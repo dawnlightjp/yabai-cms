@@ -1,0 +1,30 @@
+{
+  "hotArticles": {
+    "allTime": "歷史熱門文章",
+    "monthly": "本月熱門文章", 
+    "weekly": "本週熱門文章"
+  },
+  "contact": {
+    "title": "聯絡我們",
+    "name": "姓名",
+    "email": "電子郵件",
+    "message": "訊息",
+    "submit": "提交"
+  },
+  "navigation": {
+    "home": "首頁",
+    "articles": "文章",
+    "categories": "分類",
+    "about": "關於",
+    "contact": "聯絡"
+  },
+  "footer": {
+    "product": "產品",
+    "company": "公司",
+    "stayUpToDate": "掌握最新資訊",
+    "subscribe": "訂閱",
+    "enterEmail": "輸入您的電子郵件",
+    "privacy": "隱私政策",
+    "terms": "服務條款"
+  }
+}

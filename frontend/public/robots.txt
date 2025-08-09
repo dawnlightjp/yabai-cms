@@ -1,0 +1,33 @@
+# robots.txt for Yabai CMS
+
+User-agent: *
+Allow: /
+
+# Disallow admin and private areas
+Disallow: /admin/
+Disallow: /api/
+Disallow: /_next/
+Disallow: /studio/
+
+# Allow specific API endpoints that should be indexed
+Allow: /api/sitemap
+
+# Sitemap location
+Sitemap: http://localhost:3000/sitemap.xml
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1
+
+# Block specific bots if needed (uncomment and customize as needed)
+# User-agent: BadBot
+# Disallow: /
+
+# Allow all search engines to access images
+User-agent: *
+Allow: /images/
+Allow: /*.jpg$
+Allow: /*.jpeg$
+Allow: /*.png$
+Allow: /*.gif$
+Allow: /*.webp$
+Allow: /*.svg$

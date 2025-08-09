@@ -1,0 +1,8 @@
+{
+  "_type": "site",
+  "name": "Default Site",
+  "siteId": {
+    "_type": "slug",
+    "current": "default"
+  }
+}

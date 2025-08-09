@@ -1,0 +1,77 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# project
+.idea/
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# local env files
+.env*.local
+.env
+
+# Next.js
+.next/
+/out/
+
+# Yarn
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+.pnp.*
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Strapi
+/backend/node_modules
+/backend/.cache
+/backend/build
+/backend/dist
+/backend/admin
+/backend/database
+/backend/exports
+/backend/src/admin/app.example.js
+/backend/.env
+
+# Frontend
+/frontend/node_modules
+/frontend/.next
+/frontend/out
+/frontend/.env
+/frontend/.env.local
+/frontend/test-results
+
+# Sanity CMS (yabai-cms)
+/yabai-cms/node_modules
+/yabai-cms/.pnp
+/yabai-cms/.pnp.js
+/yabai-cms/dist
+/yabai-cms/.sanity
+/yabai-cms/logs
+/yabai-cms/coverage
+/yabai-cms/*.tsbuildinfo

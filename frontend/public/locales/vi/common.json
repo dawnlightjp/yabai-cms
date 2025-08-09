@@ -1,0 +1,30 @@
+{
+  "hotArticles": {
+    "allTime": "Bài viết hot mọi thời đại",
+    "monthly": "Bài viết hot tháng này",
+    "weekly": "Bài viết hot tuần này"
+  },
+  "contact": {
+    "title": "Liên hệ",
+    "name": "Tên",
+    "email": "Email",
+    "message": "Tin nhắn",
+    "submit": "Gửi"
+  },
+  "navigation": {
+    "home": "Trang chủ",
+    "articles": "Bài viết",
+    "categories": "Danh mục",
+    "about": "Giới thiệu",
+    "contact": "Liên hệ"
+  },
+  "footer": {
+    "product": "Sản phẩm",
+    "company": "Công ty",
+    "stayUpToDate": "Luôn cập nhật",
+    "subscribe": "Đăng ký",
+    "enterEmail": "Nhập email của bạn",
+    "privacy": "Chính sách bảo mật",
+    "terms": "Điều khoản dịch vụ"
+  }
+}

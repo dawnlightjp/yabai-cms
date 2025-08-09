@@ -1,0 +1,30 @@
+{
+  "hotArticles": {
+    "allTime": "All-Time Hot Articles",
+    "monthly": "Monthly Hot Articles",
+    "weekly": "Weekly Hot Articles"
+  },
+  "contact": {
+    "title": "Contact",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "submit": "Submit"
+  },
+  "navigation": {
+    "home": "Home",
+    "articles": "Articles",
+    "categories": "Categories",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "footer": {
+    "product": "Product",
+    "company": "Company",
+    "stayUpToDate": "Stay up to date",
+    "subscribe": "Subscribe",
+    "enterEmail": "Enter your email",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "hotArticles": {
+    "allTime": "历史热门文章",
+    "monthly": "本月热门文章", 
+    "weekly": "本周热门文章"
+  },
+  "contact": {
+    "title": "联系我们",
+    "name": "姓名",
+    "email": "电子邮箱",
+    "message": "消息",
+    "submit": "提交"
+  },
+  "navigation": {
+    "home": "首页",
+    "articles": "文章",
+    "categories": "分类",
+    "about": "关于",
+    "contact": "联系"
+  },
+  "footer": {
+    "product": "产品",
+    "company": "公司",
+    "stayUpToDate": "掌握最新资讯",
+    "subscribe": "订阅",
+    "enterEmail": "输入您的邮箱",
+    "privacy": "隐私政策",
+    "terms": "服务条款"
+  }
+}

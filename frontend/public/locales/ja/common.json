@@ -1,0 +1,30 @@
+{
+  "hotArticles": {
+    "allTime": "歴代人気記事",
+    "monthly": "今月の人気記事",
+    "weekly": "今週の人気記事"
+  },
+  "contact": {
+    "title": "お問い合わせ",
+    "name": "お名前",
+    "email": "メールアドレス",
+    "message": "メッセージ",
+    "submit": "送信"
+  },
+  "navigation": {
+    "home": "ホーム",
+    "articles": "記事",
+    "categories": "カテゴリー",
+    "about": "概要",
+    "contact": "お問い合わせ"
+  },
+  "footer": {
+    "product": "プロダクト",
+    "company": "会社",
+    "stayUpToDate": "最新情報を入手",
+    "subscribe": "購読",
+    "enterEmail": "メールアドレスを入力",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約"
+  }
+}

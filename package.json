@@ -1,0 +1,6 @@
+{
+  "name": "yabai-cms",
+  "devDependencies": {
+    "ts-jest": "^29.4.0"
+  }
+}

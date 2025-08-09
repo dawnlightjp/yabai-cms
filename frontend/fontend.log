@@ -1,0 +1,61 @@
+
+> frontend@0.1.0 dev
+> next dev
+
+   ▲ Next.js 15.3.5
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.151.98:3000
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 1007ms
+ ✓ Compiled /middleware in 92ms (108 modules)
+ ○ Compiling /[lng]/articles/[slug] ...
+ ✓ Compiled /[lng]/articles/[slug] in 1055ms (1055 modules)
+ ✓ Compiled in 78ms (334 modules)
+ GET /en/articles/second-article 200 in 654ms
+ ✓ Compiled /[lng] in 118ms (737 modules)
+ ✓ Compiled in 96ms (335 modules)
+ GET /favicon.ico 200 in 321ms
+ GET /android-chrome-192x192.png 200 in 558ms
+ GET /en/articles/second-article 200 in 78ms
+ GET /favicon.ico 200 in 4ms
+ GET /android-chrome-192x192.png 200 in 31ms
+ GET /articles/second-article 200 in 48ms
+ GET /android-chrome-192x192.png 200 in 29ms
+ GET /articles/second-article 200 in 46ms
+ GET /android-chrome-192x192.png 200 in 30ms
+ ✓ Compiled /[lng]/articles in 165ms (1106 modules)
+ GET /articles 200 in 428ms
+ GET /android-chrome-192x192.png 200 in 54ms
+ GET /articles 200 in 23ms
+ GET /android-chrome-192x192.png 200 in 30ms
+ GET /en/articles/first-article 200 in 48ms
+ GET /android-chrome-192x192.png 200 in 29ms
+ GET /articles/first-article 200 in 51ms
+ GET /android-chrome-192x192.png 200 in 29ms
+ GET /articles 200 in 50ms
+ GET /android-chrome-192x192.png 200 in 42ms
+ GET /articles 200 in 26ms
+ GET /android-chrome-192x192.png 200 in 34ms
+ ✓ Compiled /[lng]/categories in 156ms (1111 modules)
+ GET /categories 200 in 445ms
+ GET /android-chrome-192x192.png 200 in 45ms
+ GET /categories 200 in 50ms
+ GET /android-chrome-192x192.png 200 in 43ms
+ GET /categories 200 in 15ms
+ GET /android-chrome-192x192.png 200 in 32ms
+ GET /articles 200 in 42ms
+ GET /android-chrome-192x192.png 200 in 37ms
+ GET /categories 200 in 16ms
+ GET /android-chrome-192x192.png 200 in 31ms
+ ✓ Compiled in 212ms (350 modules)
+ GET /categories 200 in 14ms
+ GET /android-chrome-192x192.png 200 in 50ms
+ ✓ Compiled in 343ms (1109 modules)
+ GET /categories 200 in 89ms
+ GET /android-chrome-192x192.png 200 in 61ms
+ ✓ Compiled in 97ms (350 modules)
+ GET /categories 200 in 18ms
+ GET /android-chrome-192x192.png 200 in 28ms
+[?25h
